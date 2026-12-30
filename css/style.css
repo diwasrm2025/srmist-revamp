@@ -564,16 +564,15 @@ strong {
 }
 .dd-menu {
   position: absolute;
-  top: calc(100% + 9px);
+  top: calc(100% + 5px);
   left: 0;
   width: 288px;
   background: var(--white);
   color: var(--ink);
-  border-radius: var(--radius-md);
+  border-radius: 0 0 var(--radius-md) var(--radius-md);
   padding: 10px;
   box-shadow: var(--shadow-lg);
   border: 1px solid var(--line);
-  border-top: 3px solid var(--gold-500);
   opacity: 0;
   visibility: hidden;
   transform: translateY(8px);
@@ -3284,6 +3283,7 @@ footer > .wrap {
   display: grid;
   gap: 12px;
   margin: 22px 0 26px;
+  padding:30px 0;
   font-size: 0.96rem;
 }
 .footer-contact a {
@@ -4231,7 +4231,7 @@ dialog::backdrop {
   body {
     font-size: 16px;
   }
-  .ticker {
+  .ticker,.admission-pair{
     display: none;
   }
   .topbar-inner {
@@ -4271,7 +4271,7 @@ dialog::backdrop {
     padding-top: 10px;
   }
   .fg {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(1, minmax(0, 1fr));
   }
   .campus-top {
     flex-direction: column;
@@ -4472,6 +4472,11 @@ dialog::backdrop {
   }
   .search-head > i {
     display: none;
+  }
+  .logo-plate {
+    display:block;
+    align-items:start;
+    padding:5px 0;
   }
 }
 @media (max-width: 620px) {
